@@ -1,0 +1,670 @@
+{
+  "users": [
+    {
+      "id": "user_1",
+      "name": "John Doe",
+      "username": "johndoe",
+      "email": "john@example.com",
+      "password": "password123",
+      "preferences": {
+        "cuisine": "all",
+        "price": "all"
+      },
+      "role": "user",
+      "created_at": "2025-12-03T10:06:56.567Z",
+      "last_login": "2026-01-10T09:06:54.239Z",
+      "is_active": true
+    },
+    {
+      "id": "admin_001",
+      "name": "Administrator",
+      "username": "admin",
+      "email": "admin@forktrail.com",
+      "password": "admin123",
+      "preferences": {
+        "cuisine": "all",
+        "price": "all"
+      },
+      "role": "admin",
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "last_login": "2026-01-10T09:23:26.021Z",
+      "is_active": true
+    },
+    {
+      "id": "restaurant_7",
+      "name": "Java House Manager",
+      "username": "javahouse",
+      "email": "javahouse@restaurant.com",
+      "password": "restaurant12",
+      "preferences": {
+        "cuisine": "all",
+        "price": "all"
+      },
+      "role": "restaurant",
+      "restaurantId": 7,
+      "created_at": "2025-12-03T10:07:59.901Z",
+      "last_login": "2025-12-03T10:31:20.994Z",
+      "is_active": true
+    },
+    {
+      "id": "user_1764756683810",
+      "name": "franklin",
+      "username": "frank",
+      "email": "franklin@gmail.com",
+      "password": "franklin123",
+      "preferences": {
+        "cuisine": "all",
+        "price": "all"
+      },
+      "role": "user",
+      "restaurantId": null,
+      "created_at": "2025-12-03T10:11:23.810Z",
+      "last_login": "2025-12-03T10:12:39.845Z",
+      "is_active": true
+    },
+    {
+      "id": "restaurant_14",
+      "name": "Urban Burger Manager",
+      "username": "urbanburger",
+      "email": "urbanburger@restaurant.com",
+      "password": "restaurant12",
+      "preferences": {
+        "cuisine": "all",
+        "price": "all"
+      },
+      "role": "restaurant",
+      "restaurantId": 14,
+      "created_at": "2025-12-03T10:33:48.685Z",
+      "last_login": "2025-12-03T10:33:48.686Z",
+      "is_active": true
+    },
+    {
+      "id": "restaurant_1",
+      "name": "Carnivore Restaurant Manager",
+      "username": "carnivorerestaurant",
+      "email": "carnivorerestaurant@restaurant.com",
+      "password": "restaurant12",
+      "preferences": {
+        "cuisine": "all",
+        "price": "all"
+      },
+      "role": "restaurant",
+      "restaurantId": 1,
+      "created_at": "2026-01-10T09:23:06.441Z",
+      "last_login": "2026-01-10T09:23:06.441Z",
+      "is_active": true
+    }
+  ],
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Carnivore Restaurant",
+      "bio": "Experience authentic Kenyan nyama choma and exotic meats. Famous for our meat feast and traditional African dishes.",
+      "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "kenyan",
+      "price_range": "medium",
+      "rating": 4.7,
+      "reviews_count": 420,
+      "address": "Langata Road, Nairobi",
+      "phone": "+254 20 123 4567",
+      "hours": "11:00 AM - 11:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://share.google/2spyD2iKVLQbPxKox"
+      ],
+      "offers": [
+        "Free dessert with main course",
+        "Happy Hour 5-7pm"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80",
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "name": "Artcaffe",
+      "bio": "Modern coffee shop with great food and ambiance. Perfect for breakfast, lunch, or coffee meetings.",
+      "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "cafe",
+      "price_range": "medium",
+      "rating": 4.3,
+      "reviews_count": 320,
+      "address": "Westlands, Nairobi",
+      "phone": "+254 20 765 4321",
+      "hours": "6:00 AM - 10:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1559715745-e1b33a271c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Buy one get one free coffee",
+        "Free pastry with breakfast"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1445116572660-236099ec97a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "name": "Talisman Restaurant",
+      "bio": "Upscale dining with global cuisine and beautiful gardens. Romantic atmosphere perfect for special occasions.",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "fine dining",
+      "price_range": "high",
+      "rating": 4.8,
+      "reviews_count": 280,
+      "address": "Karen, Nairobi",
+      "phone": "+254 20 555 1234",
+      "hours": "12:00 PM - 10:30 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Wine pairing menu",
+        "Live music on weekends"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "name": "Habesha Restaurant",
+      "bio": "Authentic Ethiopian cuisine with traditional coffee ceremony. Experience the rich flavors of East Africa.",
+      "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "ethiopian",
+      "price_range": "medium",
+      "rating": 4.5,
+      "reviews_count": 190,
+      "address": "Adams Arcade, Nairobi",
+      "phone": "+254 20 444 5678",
+      "hours": "10:00 AM - 10:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1559715745-e1b33a271c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Traditional coffee ceremony",
+        "Group discounts"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 5,
+      "name": "Mambo Italia",
+      "bio": "Authentic Italian cuisine with wood-fired pizzas and homemade pasta. Family-friendly atmosphere.",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "italian",
+      "price_range": "medium",
+      "rating": 4.6,
+      "reviews_count": 310,
+      "address": "The Hub, Karen",
+      "phone": "+254 20 333 8888",
+      "hours": "11:00 AM - 10:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1559715745-e1b33a271c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Free garlic bread with main course",
+        "Kids eat free on Sundays"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1374&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 6,
+      "name": "Chinese Dragon",
+      "bio": "Traditional Chinese cuisine with Sichuan and Cantonese specialties. Perfect for family dinners and celebrations.",
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "chinese",
+      "price_range": "medium",
+      "rating": 4.4,
+      "reviews_count": 270,
+      "address": "CBD, Nairobi",
+      "phone": "+254 20 222 9999",
+      "hours": "10:30 AM - 10:30 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1559715745-e1b33a271c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Lunch buffet special",
+        "Free delivery within 5km"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 7,
+      "name": "Java House",
+      "bio": "Kenya's favorite coffee house serving great coffee, burgers, and sandwiches in a cozy atmosphere.",
+      "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "cafe",
+      "price_range": "medium",
+      "rating": 4.2,
+      "reviews_count": 380,
+      "address": "Multiple Locations, Nairobi",
+      "phone": "+254 20 111 2222",
+      "hours": "6:30 AM - 9:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1559715745-e1b33a271c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Free refill on coffee",
+        "Breakfast special until 11am"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 8,
+      "name": "Mister Singh's India",
+      "bio": "Authentic North Indian cuisine with tandoori specialties and vegetarian options. Family-run since 1990.",
+      "image": "https://images.unsplash.com/photo-1565299585323-38174c13fae8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "indian",
+      "price_range": "medium",
+      "rating": 4.5,
+      "reviews_count": 210,
+      "address": "Luthuli Avenue, Nairobi",
+      "phone": "+254 20 777 8888",
+      "hours": "11:30 AM - 10:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1565299585323-38174c13fae8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Lunch buffet",
+        "Free papadum with every order"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1565299585323-38174c13fae8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 9,
+      "name": "Fogo Gaucho",
+      "bio": "Brazilian churrascaria with all-you-can-eat meat carved tableside. Experience authentic Brazilian rodizio.",
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "brazilian",
+      "price_range": "high",
+      "rating": 4.7,
+      "reviews_count": 180,
+      "address": "Westlands, Nairobi",
+      "phone": "+254 20 666 5555",
+      "hours": "12:00 PM - 11:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Free caipirinha with dinner",
+        "Weekend live music"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 10,
+      "name": "The Arbor",
+      "bio": "Modern European cuisine with farm-to-table ingredients. Romantic setting with beautiful garden views.",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "fine dining",
+      "price_range": "high",
+      "rating": 4.8,
+      "reviews_count": 150,
+      "address": "Lavington, Nairobi",
+      "phone": "+254 20 444 3333",
+      "hours": "6:00 PM - 11:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Wine tasting evenings",
+        "Private dining available"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 11,
+      "name": "Mama Oliech",
+      "bio": "Home of the famous fried fish with traditional Kenyan accompaniments. A Nairobi institution.",
+      "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "kenyan",
+      "price_range": "low",
+      "rating": 4.4,
+      "reviews_count": 290,
+      "address": "Hurlingham, Nairobi",
+      "phone": "+254 20 333 4444",
+      "hours": "10:00 AM - 10:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Free traditional vegetables with fish",
+        "Family portions available"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 12,
+      "name": "About Thyme",
+      "bio": "Mediterranean-inspired cuisine with fresh ingredients and creative cocktails. Perfect for date nights.",
+      "image": "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "mediterranean",
+      "price_range": "medium",
+      "rating": 4.6,
+      "reviews_count": 230,
+      "address": "Westlands, Nairobi",
+      "phone": "+254 20 222 1111",
+      "hours": "11:00 AM - 11:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Happy hour 5-7pm",
+        "Live jazz on Fridays"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 13,
+      "name": "Harvest Restaurant",
+      "bio": "Farm-to-table dining experience with seasonal menus and organic ingredients. Sustainable and delicious.",
+      "image": "https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "contemporary",
+      "price_range": "high",
+      "rating": 4.7,
+      "reviews_count": 170,
+      "address": "Karen, Nairobi",
+      "phone": "+254 20 555 6666",
+      "hours": "12:00 PM - 10:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Seasonal tasting menu",
+        "Wine pairing available"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 14,
+      "name": "Urban Burger",
+      "bio": "Gourmet burgers with creative toppings and hand-cut fries. Casual dining with craft beers.",
+      "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "american",
+      "price_range": "medium",
+      "rating": 4.3,
+      "reviews_count": 340,
+      "address": "Kilimani, Nairobi",
+      "phone": "+254 20 777 9999",
+      "hours": "11:00 AM - 11:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Buy one get one free on Tuesdays",
+        "Student discount"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 15,
+      "name": "Zen Garden",
+      "bio": "Authentic Japanese cuisine including sushi, sashimi, and teppanyaki. Traditional atmosphere.",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "japanese",
+      "price_range": "high",
+      "rating": 4.8,
+      "reviews_count": 190,
+      "address": "Parklands, Nairobi",
+      "phone": "+254 20 888 7777",
+      "hours": "12:00 PM - 10:30 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Sushi happy hour",
+        "Teppanyaki table booking"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 16,
+      "name": "The Alchemist",
+      "bio": "Trendy bar and restaurant with creative cocktails, live music, and diverse food menu. Social hotspot.",
+      "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "bar",
+      "price_range": "medium",
+      "rating": 4.5,
+      "reviews_count": 410,
+      "address": "Westlands, Nairobi",
+      "phone": "+254 20 999 0000",
+      "hours": "4:00 PM - 2:00 AM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Live music nightly",
+        "Cocktail masterclasses"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 17,
+      "name": "Le Palanka",
+      "bio": "French-inspired cuisine with African influences. Elegant dining with extensive wine selection.",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "french",
+      "price_range": "high",
+      "rating": 4.7,
+      "reviews_count": 160,
+      "address": "Karen, Nairobi",
+      "phone": "+254 20 444 8888",
+      "hours": "6:00 PM - 11:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Wine Wednesday specials",
+        "Private chef experiences"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    },
+    {
+      "id": 18,
+      "name": "Nyama Mama",
+      "bio": "Modern take on Kenyan street food with vibrant atmosphere and creative cocktails. Fun and flavorful.",
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80",
+      "cuisine": "kenyan",
+      "price_range": "medium",
+      "rating": 4.4,
+      "reviews_count": 270,
+      "address": "Delta Towers, Westlands",
+      "phone": "+254 20 333 7777",
+      "hours": "11:00 AM - 11:00 PM",
+      "menu_images": [
+        "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "offers": [
+        "Traditional Thursday specials",
+        "Signature cocktail flights"
+      ],
+      "gallery": [
+        "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80"
+      ],
+      "created_at": "2025-12-03T10:06:56.569Z",
+      "updated_at": "2025-12-03T10:06:56.569Z",
+      "is_active": true
+    }
+  ],
+  "userLists": {
+    "user_1": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ]
+  },
+  "userActivity": [],
+  "reviews": [],
+  "bookings": [
+    {
+      "id": 1,
+      "userId": "user_1",
+      "restaurantId": 7,
+      "date": "2025-12-17",
+      "time": "19:00",
+      "guests": 4,
+      "notes": "",
+      "status": "confirmed",
+      "depositAmount": 500,
+      "created_at": "2025-12-03T10:07:35.816Z",
+      "updated_at": "2025-12-03T10:08:08.529Z",
+      "mpesaCode": "tyugh",
+      "paymentConfirmed": true
+    },
+    {
+      "id": 2,
+      "userId": "user_1764756683810",
+      "restaurantId": 7,
+      "date": "2025-12-17",
+      "time": "21:00",
+      "guests": 2,
+      "notes": "",
+      "status": "confirmed",
+      "depositAmount": 500,
+      "created_at": "2025-12-03T10:12:05.848Z",
+      "updated_at": "2025-12-03T10:12:26.344Z",
+      "mpesaCode": "rtyu",
+      "paymentConfirmed": true
+    },
+    {
+      "id": 3,
+      "userId": "user_1764756683810",
+      "restaurantId": 7,
+      "date": "2025-12-03",
+      "time": "19:30",
+      "guests": 6,
+      "notes": "vegan courses",
+      "status": "confirmed",
+      "depositAmount": 500,
+      "created_at": "2025-12-03T10:13:09.799Z",
+      "updated_at": "2025-12-03T10:31:25.097Z",
+      "mpesaCode": "gthy",
+      "paymentConfirmed": true
+    },
+    {
+      "id": 4,
+      "userId": "user_1",
+      "restaurantId": 7,
+      "date": "2025-12-04",
+      "time": "19:00",
+      "guests": 2,
+      "notes": "",
+      "status": "confirmed",
+      "depositAmount": 500,
+      "created_at": "2025-12-03T10:31:03.572Z",
+      "updated_at": "2025-12-03T10:31:36.131Z",
+      "mpesaCode": "tyur",
+      "paymentConfirmed": true
+    },
+    {
+      "id": 5,
+      "userId": "user_1",
+      "restaurantId": 14,
+      "date": "2025-12-03",
+      "time": "18:00",
+      "guests": 2,
+      "notes": "",
+      "status": "confirmed",
+      "depositAmount": 500,
+      "created_at": "2025-12-03T10:33:19.897Z",
+      "updated_at": "2025-12-03T10:34:14.975Z",
+      "mpesaCode": "tyup",
+      "paymentConfirmed": true
+    }
+  ]
+}
